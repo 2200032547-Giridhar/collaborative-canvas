@@ -1,4 +1,4 @@
-const socket = io();
+const socket = io("https://collaborative-canvas-f67v.onrender.com/");
 
 const ws = {
   sendStroke: stroke => socket.emit("stroke:add", stroke),
